@@ -5,16 +5,16 @@ Naming Conventions:
 ### **Variable Name:**
 Variable name should in lower case. For multiple word variables, the should be in “lower_case_with_underscores”.
 
-Example:
+Example: 
 avaibility_for
 
-**### Method Name:**
+### ** Method Name:**
 Method name should in lower case. For multiple word variables, the should be in “lower_case_with_underscores”.
 
 Example:
 setAmbulance_fee
 
-**### Package and Module Names:**
+### ** Package and Module Names:**
 The package or module name should in lower case and short. For multiple word variables, the should be in “UppercaseUppercase”.
 
 Example:
@@ -23,7 +23,7 @@ class DriverInfo
 ### **Exception Names:**
 Because exceptions should be classes, the class naming convention applies here. However, you should use the suffix “Error” on your exception names (if the exception actually is an error).
 
-**### Indentation:**
+### ** Indentation:**
 Use 4 spaces per indentation level.
 
 Example:
