@@ -2,11 +2,11 @@ This project is about making an android app for calling an **emergency ambulance
 
 ### Team members:
 
-Meherun Nessa Maria
-ID: 1911120642
+* Meherun Nessa Maria
+* ID: 1911120642
 
-Labiba Tahsin 
-ID: 191
+* Labiba Tahsin 
+* ID: 191
 
-Rifah Tasnia
-ID: 1912787642
+* Rifah Tasnia
+* ID: 1912787642
