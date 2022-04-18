@@ -26,12 +26,6 @@ Variable name should in lower case. For multiple word variables, the should be i
 Example: 
 avaibility_for
 
-### **Interfaces Name:**
-Interfaces should in lower case. For multiple word variables, they should be in “UppercaseUppercase”.
-
-Example: 
-interface UserClickListener
-
 ### **Method Name:**
 Method name should in lower case. For multiple word variables, they should be in “lowercaseUppercase”.
 
