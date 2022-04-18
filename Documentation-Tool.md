@@ -1,15 +1,15 @@
-##  Module and Orchid setup
+###  Module and Orchid setup
 
 
-## Adding content
+### Adding content
 
 
-## Theme configuration and Site Info
+### Theme configuration and Site Info
 
 
-## Generate Java code
+### Generate Java code
 
 
-## Deploy On Github Pages
+### Deploy On Github Pages
 
 
