@@ -1,1 +1,1 @@
-All meetings were held in google meet through sharing links in [Slack](cse327project-crew.slack.com). The meeting minutes were updated at the end of the meeting. The list of work assigned per member was added in [Trello](https://trello.com/b/MtED0p5M/cse327project).
+All meetings were held in google meet through sharing links in [Slack](https://app.slack.com/client/T0363SYQPD1/C03BHF4RFUN). The meeting minutes were updated at the end of the meeting. The list of work assigned per member was added in [Trello](https://trello.com/b/MtED0p5M/cse327project).
