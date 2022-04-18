@@ -1,46 +1,31 @@
-# Coding Standards: JAVA
+## Coding Standards: JAVA
 
 Naming Conventions:
-Variable Name:
-Variable name should in lower case. For multiple word variable the should in “lower_case_with_underscores”.
+
+### **Variable Name:**
+Variable name should in lower case. For multiple word variables, the should be in “lower_case_with_underscores”.
 
 Example:
-price_of_tea_in_china
-my_name
-for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).
-Examples is_student = True
+avaibility_for
 
-Constants Name:
-Constants are usually defined on a module level and written in all capital letters with underscores separating words.
-
-Examples
-MAX_OVERFLOW
-TOTAL
-
-Method Name:
-Method name should in lower case. For multiple word variable the should in “lower_case_with_underscores”.
+**### Method Name:**
+Method name should in lower case. For multiple word variables, the should be in “lower_case_with_underscores”.
 
 Example:
-def my_function():
-….print("Hello from a function")
+setAmbulance_fee
 
-Package and Module Names:
-Package or module name should in lower case and short. For multiple word variable the should in “lower_case_with_underscores”.
-
-Class Name:
-Class names should normally use the Pascal Casing convention.
+**### Package and Module Names:**
+The package or module name should in lower case and short. For multiple word variables, the should be in “UppercaseUppercase”.
 
 Example:
-class MyClass:
-….x = 5
+class DriverInfo
 
-Exception Names:
+### **Exception Names:**
 Because exceptions should be classes, the class naming convention applies here. However, you should use the suffix “Error” on your exception names (if the exception actually is an error).
 
-Indentation:
+**### Indentation:**
 Use 4 spaces per indentation level.
 
 Example:
-if (this_is_one_thing and
-….that_is_another_thing):
-….do_something()
+public boolean onCreateOptionsMenu(Menu menu) {
+    MenuInflater inflater = getMenuInflater();
