@@ -1,6 +1,6 @@
  ### 1. Login - logout
- ### 2. Searching nearby hospitals and Ambulances
+ ### 2. Searching nearby hospitals and ambulances
  ### 3. Map loading
- ### 4. Payment
- ### 5. Cancel ride
- ### 6. Driver arrival real-time update
+ ### 4. Cancel ride
+ ### 5. Web app for registration of ambulance, hospital, company and driver
+ ### 6. Llocation update storing in db
