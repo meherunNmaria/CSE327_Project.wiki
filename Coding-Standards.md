@@ -1,6 +1,24 @@
-## Coding Standards: JAVA
+### Coding Standards: JAVA
 
-Naming Conventions:
+## **Naming Conventions**
+
+### **Package Names:**
+The package name should in lower case and short.
+
+Example:
+package com.example.ambulanceapp;
+
+### **Classes Names:**
+The class name should in lower case and short. For multiple word variables, the should be in “UppercaseUppercase”.
+
+Example:
+class hospitals
+class DriverInfo
+### **Interfaces Name:**
+Interfaces should in lower case. For multiple word variables, they should be in “UppercaseUppercase”.
+
+Example: 
+interface UserClickListener
 
 ### **Variable Name:**
 Variable name should in lower case. For multiple word variables, the should be in “lower_case_with_underscores”.
@@ -8,17 +26,17 @@ Variable name should in lower case. For multiple word variables, the should be i
 Example: 
 avaibility_for
 
+### **Interfaces Name:**
+Interfaces should in lower case. For multiple word variables, they should be in “UppercaseUppercase”.
+
+Example: 
+interface UserClickListener
+
 ### **Method Name:**
-Method name should in lower case. For multiple word variables, the should be in “lower_case_with_underscores”.
+Method name should in lower case. For multiple word variables, they should be in “lowercaseUppercase”.
 
 Example:
-setAmbulance_fee
-
-### **Package and Module Names:**
-The package or module name should in lower case and short. For multiple word variables, the should be in “UppercaseUppercase”.
-
-Example:
-class DriverInfo
+void onCreate
 
 ### **Exception Names:**
 Because exceptions should be classes, the class naming convention applies here. However, you should use the suffix “Error” on your exception names (if the exception actually is an error).
