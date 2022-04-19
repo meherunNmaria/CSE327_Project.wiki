@@ -15,7 +15,3 @@
 ### Deploy On Github Pages
 
 
-
-
-## Documentation tool: dossify (for web app)
-
