@@ -58,6 +58,47 @@ It's for those who are in need of an emergency ambulance to save a life.
 •	Riders should be able to request an ambulance. They should also be able to cancel an ambulance after requesting but before boarding it.
 •	We should be able to save the trip information.
 
+
+1. As a user: Driver (Web application)
+I want to register my vehicle in a web application.
+So that, the mobile application can rent it and use it as an ambulance for emergency purposes.
+•	A driver can use the web app to register their vehicle independently
+•	The driver can register using ID, name, phone number
+•	They also has to specify the type of service they would register their vehicle for.
+•	The driver can mention if he’s currently working under a company/hospital.
+•	He must include the License plate no. of his vehicle.
+•	He has to provide his expected renumeration per kilometre 
+
+
+2. As a user: Company (Web application)
+I want to register my company’s vehicle in a web application.
+So that, the mobile application can rent it and use it as an ambulance for emergency purposes.
+•	A company can use the web app to register their vehicle independently.
+•	The company has to register by using their company name, phone number and address.
+•	The company can provide his expected renumeration per kilometre 
+
+
+3. As a user: Hospital (Web application)
+I want to register my Hospital’s ambulance in a web application.
+So that, the mobile application can rent it and use it as an ambulance during emergency.
+•	The hospital can use the web app to register their ambulance.
+•	They can register by using the hospital name, phone number and address.
+•	They can provide their expected renumeration for the ambulance per kilometre.
+
+4. As a user 
+I want to book an ambulance online through the android application
+So that, I don’t have to go through a tedious process of manually booking an ambulance during emergency.
+Confirmation
+•	User has to signup to access the application.
+•	If the user completes signing up then they can use the email and password to login.
+•	The user can confirm location of a hospital .
+•	He/she can select the nearby hospital .
+•	He/she can select the ride preferences.
+•	He/she can cancel the ride if it’s required.
+
+
+
+
 ### 3.2 Non-Functional Requirements:
 •	The system should be reliable. It should always be up and running.
 •	The system should have high performance.
