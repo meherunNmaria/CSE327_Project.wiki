@@ -1,7 +1,10 @@
 ## JUnit - Test Framework
 
 ### Overview
-JUnit is a Regression Testing Framework used by developers to implement unit testing in Java, and accelerate programming speed and increase the quality of code.
+JUnit is a Regression Testing Framework used by developers to implement unit testing in Java, accelerate programming speed and increase the quality of code. JUnit has been important in the development of test-driven development and is one of a family of unit testing frameworks collectively known as xUnit, that originated with JUnit. JUnit Framework can be easily integrated with either of the following −
+* Eclipse
+* Ant
+* Maven
 
 ### Fixtures
 Fixtures is a fixed state of a set of objects used as a baseline for running tests. The purpose of a test fixture is to ensure that there is a well-known and fixed environment in which tests are run so that results are repeatable. It includes −
