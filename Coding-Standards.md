@@ -1,7 +1,5 @@
 ## Coding Standards: **JAVA** (for mobile app)
 
-## **Naming Conventions**
-
 ### **Package Names:**
 The package name should in lower case and short.
 
