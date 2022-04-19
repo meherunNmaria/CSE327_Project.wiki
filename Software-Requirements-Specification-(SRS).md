@@ -85,7 +85,7 @@ So that, the mobile application can rent it and use it as an ambulance during em
 •	They can register by using the hospital name, phone number and address.
 •	They can provide their expected renumeration for the ambulance per kilometre.
 
-4. As a user 
+4. As a user: mobile application user
 I want to book an ambulance online through the android application
 So that, I don’t have to go through a tedious process of manually booking an ambulance during emergency.
 Confirmation
