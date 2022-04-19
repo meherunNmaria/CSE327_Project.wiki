@@ -1,7 +1,8 @@
 ### Title: 
 Emergency Ambulance Service
 
-### Actor: User, Service providers(Hospitals, Companies and Drivers)
+### Actor: 
+User, Service providers(Hospitals, Companies and Drivers)
 
 ### Scenario: 
 There is an emergency patient who needs to be taken to the hospital nearby. The user 
